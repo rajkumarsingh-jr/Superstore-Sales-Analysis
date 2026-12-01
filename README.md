@@ -61,7 +61,7 @@ Superstore-Sales-Analysis/
 ```
 
 ## Dashboard Preview
-![Superstore Dashboard](images/SUPERSTORE%20SALES%20%26%20PROFIT%20ANALYSIS.png)
+![Superstore Dashboard](SUPERSTORE%20SALES%20%26%20PROFIT%20ANALYSIS.png)
 
 ## Python Visualizations
 
