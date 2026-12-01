@@ -32,28 +32,53 @@ An end-to-end Data Analytics project using the Sample Superstore dataset to anal
 - Tables recorded the largest sub-category loss.
 - Sales were highest in November. 
 
-## 📊 Tableau Dashboard Preview
-![Superstore Dashboard](SUPERSTORE%20SALES%20%26%20PROFIT%20ANALYSIS.png)
+## Project Folder Structure
+```text
+Superstore-Sales-Analysis/
+│
+├── data/
+│   └── Sample - Superstore.csv
+│
+├── images/
+│   ├── Sales_Analysis.png
+│   ├── Profit_Analysis.png
+│   ├── Region_Analysis.png
+│   ├── Yearly_Sales_Trend.png
+│   ├── Top_Customers.png
+│   └── SUPERSTORE SALES & PROFIT ANALYSIS.png
+│
+├── notebooks/
+│   └── superstore_final_analysis.ipynb
+│
+├── sql/
+│   └── Superstore_Complete_Analysis.sql
+│
+├── tableau/
+│   └── Superstore_Sales_Analysis.twbx
+│
+├── README.md
+└── requirements.txt
+```
 
-## 📁 Project Structure
-- `Sample - Superstore.csv` : Raw dataset
-- `superstore_final_analysis.ipynb` : Python data cleaning & analysis
-- `Superstore_Complete_Analysis.sql` : 18 SQL queries
-- `Superstore_Sales_Analysis.twbx` : Tableau dashboard file
-- `SUPERSTORE SALES & PROFIT ANALYSIS.png` : Dashboard screenshot
-- `Sales_Analysis.png`, `Profit_Analysis.png`, `Region_Analysis.png`, `Yearly_Sales_Trend.png`, `Top_Customers.png` : Python charts
-- `requirements.txt` : Python libraries list
-- `README.md` : Project details
+## Dashboard Preview
+![Superstore Dashboard](images/SUPERSTORE%20SALES%20%26%20PROFIT%20ANALYSIS.png)
 
-## Project Workflow
-1. Data loading and cleaning using Python.
-2. Exploratory Data Analysis (EDA).
-3. Business analysis using SQL.
-4. Interactive dashboard creation using Tableau.
-5. Business insights and visualization.
+## Python Visualizations
 
-## Dashboard & Visualizations
-See the `images/` folder for project charts and dashboard screenshots.
+### Sales Analysis
+![Sales Analysis](images/Sales_Analysis.png)
+
+### Profit Analysis
+![Profit Analysis](images/Profit_Analysis.png)
+
+### Region Analysis
+![Region Analysis](images/Region_Analysis.png)
+
+### Yearly Sales Trend
+![Yearly Sales Trend](images/Yearly_Sales_Trend.png)
+
+### Top Customers
+![Top Customers](images/Top_Customers.png)
 
 ## Conclusion
 This project demonstrates practical skills in data cleaning, exploratory data analysis, SQL querying, data visualization, and business insight generation.
