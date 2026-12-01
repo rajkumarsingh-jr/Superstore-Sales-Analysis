@@ -30,18 +30,20 @@ An end-to-end Data Analytics project using the Sample Superstore dataset to anal
 - Technology generated the highest category sales.
 - West region had the highest sales and profit.
 - Tables recorded the largest sub-category loss.
-- Sales were highest in November.
+- Sales were highest in November. 
 
-## Project Structure
-```text
-Superstore_Project/
-├── data/
-├── notebooks/
-├── sql/
-├── images/
-├── README.md
-└── requirements.txt
-```
+## 📊 Tableau Dashboard Preview
+![Superstore Dashboard](SUPERSTORE%20SALES%20%26%20PROFIT%20ANALYSIS.png)
+
+## 📁 Project Structure
+- `Sample - Superstore.csv` : Raw dataset
+- `superstore_final_analysis.ipynb` : Python data cleaning & analysis
+- `Superstore_Complete_Analysis.sql` : 18 SQL queries
+- `Superstore_Sales_Analysis.twbx` : Tableau dashboard file
+- `SUPERSTORE SALES & PROFIT ANALYSIS.png` : Dashboard screenshot
+- `Sales_Analysis.png`, `Profit_Analysis.png`, `Region_Analysis.png`, `Yearly_Sales_Trend.png`, `Top_Customers.png` : Python charts
+- `requirements.txt` : Python libraries list
+- `README.md` : Project details
 
 ## Project Workflow
 1. Data loading and cleaning using Python.
